@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pre-ICFES Saber 11 - Simulacro</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <header class="navbar">
+    <div class="logo">
+      <span class="logo-icfes">Saber 11</span>
+      <span class="badge-prep">PRE-ICFES</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-btn">Inicio</a>
+      <a href="simulacro.html" class="nav-btn active">Simulacro</a>
+      <a href="materias.html" class="nav-btn">Materias</a>
+      <a href="historial.html" class="nav-btn">Historial</a>
+    </nav>
+  </header>
+
+  <!-- CONTENEDOR DEL SIMULACRO -->
+  <main class="container">
+    <div class="quiz-container">
+      <div class="quiz-header">
+        <span class="tag-materia">Cargando...</span>
+        <span class="contador">Pregunta 1</span>
+      </div>
+      
+      <h2>Cargando pregunta...</h2>
+      
+      <div class="opciones-grid"></div>
+      
+      <div class="quiz-footer">
+        <button class="btn-primary">Confirmar y Siguiente</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- ARCHIVOS DE JAVASCRIPT (EN ORDEN ESTRICTO) -->
+  <script src="preguntas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
